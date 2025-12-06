@@ -1,0 +1,77 @@
+.guide{
+  text-align: center;
+  padding-top: 60px;
+  padding-bottom: 20px;
+  font-size: 350%;
+  color: #f3f3f3;}
+  
+#tipContent{
+    font-family: 'Stack Sans Headline';
+    border-radius: 15px;
+    text-align: center;
+    line-height: 40px;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    padding: 40px 40px;
+    background-color: rgb(255, 255, 255);
+    font-size: 20px;
+    display: block;
+}
+#tipTitle{
+  font-family: 'Momo Trust Display';
+  text-align: center;
+  font-size: 350%;
+  color: #f3f3f3;
+}
+    #prevBtn {
+      position: relative;
+      background: #06b1db;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      text-decoration: none;
+      font-family: sans-serif;
+      display: inline-block;
+      box-shadow: 0 5px 0 #03a1c9;
+      transform: translateY(0);
+      transition: transform 0.1s, box-shadow 0.1s;
+    }
+
+    #prevBtn:hover {
+      transform: translateY(2px);
+      box-shadow: 0 3px 0 #027f9e;
+    }
+
+    #prevBtn:active {
+      transform: translateY(5px);
+      box-shadow: 0 0 0 #027f9e;
+    }
+
+     #nextBtn {
+      position: relative;
+      background: #06b1db;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      text-decoration: none;
+      font-family: sans-serif;
+      display: inline-block;
+      box-shadow: 0 5px 0 #027f9e;
+      transform: translateY(0);
+      transition: transform 0.1s, box-shadow 0.1s;
+    }
+
+    #nextBtn:hover {
+      transform: translateY(2px);
+      box-shadow: 0 3px 0 #027f9e;
+    }
+
+    #nextBtn:active {
+      transform: translateY(5px);
+      box-shadow: 0 0 0 #027f9e;
+    }
+
+  .nav{
+   text-align: center;
+  }

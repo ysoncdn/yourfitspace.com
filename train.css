@@ -1,0 +1,98 @@
+.contrain{
+    text-align: center;
+    padding-top: 40px;
+}
+.t1{
+    font-size: 30px;
+    color: white;
+    
+}
+#train{
+    color: blueviolet;
+    display: inline-flex;
+
+}
+.trainerbutton{
+    display: flex;
+    justify-content: center;
+    gap: 130px;
+    margin-top: 200px;
+}
+.cirb{
+    position: relative;
+    bottom: 0;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: white;
+    overflow: visible;
+}
+.imgt{
+    position: absolute;
+    bottom: -1px;
+    left: 50%;
+    width: 250px;
+    transform: translateX(-50%);
+    transition: 0.4s ease;
+    border-bottom-left-radius: 37%;
+    border-bottom-right-radius: 38%;
+}
+.at:hover .imgt {
+  transform: translateX(-50%) translateY(-5px) scale(1.08);
+}
+
+
+
+.cirb1{
+    position: relative;
+    bottom: 0;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: white;
+    overflow: visible;
+}
+.imgt1{
+    position: absolute;
+    bottom: -1px;
+    left: 50%;
+    width: 278px;
+    transform: translateX(-50%);
+    transition: 0.4s ease;
+    border-bottom-left-radius: 41%;
+    border-bottom-right-radius: 41%;
+}
+.at:hover .imgt1 {
+  transform: translateX(-50%) translateY(-5px) scale(1.08);
+}
+
+
+.cirb2{
+    position: relative;
+    bottom: 0;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: white;
+    overflow: visible;
+}
+.imgt2{
+    position: absolute;
+    bottom: -1px;
+    left: 50%;
+    width: 470px;
+    transform: translateX(-50%);
+    transition: 0.4s ease;
+    border-bottom-left-radius: 56%;
+    border-bottom-right-radius: 57%;
+}
+.at:hover .imgt2 {
+  transform: translateX(-50%) translateY(-5px) scale(1.08);
+}
+
+footer{
+    margin-top: 80px;
+    position: relative;
+    display: block;
+    color: white;
+}

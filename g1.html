@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<head>
+    <title>Your FitSpace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Rubik:ital,wght@0,300..900;1,300..900&family=Stack+Sans+Headline:wght@200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guide.css">
+
+</head>
+
+<body>
+    
+<header class="head">
+    <div class="hl">
+    <img src="img/logo.png" class="logo">
+    <h1 class="name" id="momo">Your FitSpace</h1>
+    </div>
+    <nav class="navbar">
+        <ul id="rub">
+            <li><a href="index.html" class="nava">HOME</a></li>
+            <li><a href="programs.html" class="nava">PROGRAMS</a></li>
+            <li><a href="calendar.html" class="nava">CALENDAR</a></li>
+            <li><a href="guides.html" class="nava">GUIDES</a></li>
+            <li><a href="about.html" class="nava">ABOUT US</a></li>
+        </ul>
+           
+            <a href="contact.html"><button class="button1" id="rub"> <i class="bi bi-person-lines-fill" id="ic"></i> CONTACT US </button></a>
+        
+    </nav>
+</header>
+
+  <div id="tipBox">
+  <h2 id="tipTitle">Loading title...</h2>
+  <p id="tipContent">Loading content...</p>
+
+  <div class="nav">
+    <button id="prevBtn" >Previous</button>
+    <button id="nextBtn" >Next</button>
+  
+  </div>
+</div>
+
+
+<script>
+  // Define your tips with title and content
+  const tips = [
+    { title: "SELF CARE TIPS", 
+    content: "Self-care is a key part of your fitness journey. It's not only about working out, but also how you rest, fuel, and care for yourself every day. Get enough sleep to help your muscles recover and your energy stay strong. Drink water throughout the day to stay hydrated and support your body's performance. Choose balanced meals that nourish you—lean proteins, vegetables, fruits, whole grains, and healthy fats. Take time to stretch and move your body gently to prevent injury and improve flexibility.Most importantly, listen to your body. Know when to push forward and when to rest. Celebrate small progress and avoid comparing yourself to others.A strong and healthy body starts with taking care of yourself, inside and out." },
+
+    { title: "MINDFULLNES REMINDERS", 
+    content: "<b>Breathing:</b>     Begin and end your workout with slow, deep breathing. Inhale through your nose and exhale through your mouth to calm your mind and prepare your body. <br><b>Rest Breaks:</b>  Take short 30-60 second breaks between sets to reset your breathing and form. Make sure to include full rest days each week for muscle recovery. <br><b>Body Check-Ins:</b>   Pause occasionally to notice how your body feels. Check your posture, energy levels, and hydration. Adjust when needed to stay safe and comfortable. <br><b>Stay Present:</b>  Focus on each movement and each breath. Avoid rushing. Staying present helps improve form, lowers stress, and makes your workout more meaningful. <br><b>End with Stillness:</b>   Close your session with a minute of quiet breathing or gentle stretching to relax your muscles and leave your workout feeling grounded and refreshed." },
+
+    { title: "MOTIVATIONAL TIPS", 
+    content: "• Consistency matters <br>Keep showing up — small steps every day build real results.<br>• Embrace challenges <br>Difficult moments help you grow stronger.<br>• Commit daily <br>Even light effort counts. Progress adds up over time.<br>• Trust the process <br>Results take time. Stay patient and focused.<br>• Keep moving <br>Low energy? Do what you can — forward is forward.<br>• Believe in yourself <br>Your strength is greater than you think." },
+
+    { title: "WHAT HAPPENS WHEN YOU EXERCISE?", 
+    content: "When you exercise, your body goes through several changes:<br><b>Heart and Lungs:</b> Your heart beats faster, and your breathing increases to deliver more oxygen to your muscles.<br><b>Muscles:</b> Muscles work harder, get stronger, and improve endurance over time.<br><b>Energy:</b> Exercise boosts energy by improving blood flow and oxygen delivery.<br><b>Mood:</b> Physical activity releases endorphins, helping reduce stress and improve mood.<br><b>Metabolism:</b> Your body burns calories and becomes more efficient at using energy.<br><b>Flexibility & Balance:</b> Regular movement improves coordination, balance, and joint flexibility.<br>These changes make your body healthier, stronger, and more resilient." },
+
+    { title: "PROGRESS TRACKING", 
+    content: "<b>Start Simple:</b><br> Keep track of basic details like reps, sets, weight used, or time held.<b><br>Check Weekly:</b><br> Compare your performance each week to notice small improvements.<br><b>Track How You Feel:</b><br> Progress is also shown in energy, strength, and confidence—not just appearance.<br><b>Celebrate Small Wins:</b><br> Every improvement counts. Be proud of consistency and effort.<br><b>Go at Your Own Pace:</b><br> Progress looks different for everyone. Focus on your personal growth." },
+
+    { title: "WARM UP", 
+    content: "<b>Light Movement:</b><br> Start with 2-3 minutes of easy movement (walking, marching, or slow jogging).<br><b>Joint Loosening:</b><br> Do small circles with your arms, shoulders, hips, and ankles to wake up your joints.<br><b>Muscle Activation:</b><br> Do simple moves like squats, lunges, or push-ups to warm the muscles you;ll use.<br><b>Gradual Build-Up:</b><br> Slowly increase your pace so your body feels ready—not tired."},
+
+    { title: "COOL DOWN", 
+    content: "<b>Slow Movement:</b><br> Walk or move slowly for 1-2 minutes to bring your heart rate down.<br><b>Stretch Muscles Used:</b><br> Hold gentle stretches for 15-30 seconds, focusing on areas that feel tight.<br><b>Deep Breathing:</b><br> Take slow, deep breaths to relax your body and calm your mind.<br><b>End Steady:</b><br> Finish when your breathing feels even and your body feels relaxed." },
+
+    { title: "WHAT IS EXERCISE?", 
+    content: "<b>Definition: </b> Exercise is any physical activity that strengthens your body and improves your health.<br><b>Examples:</b> Walking, stretching, dancing, running, and strength training are all forms of exercise.<br><b>How It Works:</b>  During exercise, your muscles, heart, and lungs work harder, helping your body become stronger over time.<br><b>Benefits:</b><br>• Increases energy<br>• Improves mood<br>• Supports a healthy weight<br>• Strengthens muscles and bones<br>• Helps you move and feel better<br><b>Purpose:</b>  Exercise is not just about how you look. It helps you live healthier, feel stronger, and build confidence in your everyday life." },
+
+    { title: "HOW TO EXERCISE MORE?", 
+    content: "<b>Set a Schedule:</b> Pick specific days and times for workouts. Consistency builds habit.<b><br>Start Small:</b> Begin with short sessions and gradually increase duration or intensity.<br><b>Mix It Up:</b> Try different activities—walking, dancing, strength training—to stay motivated.<br><b>Track Progress:</b> Use a journal or app to see improvements and stay encouraged.<br><b>Find a Buddy:</b> Exercising with friends makes it fun and keeps you accountable.<br><b>Reward Yourself:</b> Celebrate milestones to stay motivated and enjoy the process." },
+
+    { title: "HOW TO STAY FIT WITHOUT A GYM?", 
+    content: "<b>Bodyweight Exercises:</b> Push-ups, squats, lunges, and planks strengthen muscles anywhere.<br><b>Walk or Run:</b> Simple, effective cardio that can be done outdoors.<br><b>Home Workouts:</b> Use online videos or apps for guided routines.<br><b>Stretching & Yoga:</b> Improve flexibility, balance, and reduce stress.<br><b>Household Activities:</b> Cleaning, gardening, or carrying groceries can keep you active.<br><b>Consistency:</b> Make movement a daily habit, even in short 10-15 minute sessions.<br>You don't need equipment—regular, intentional movement keeps your body healthy and strong." },
+
+    { title: " HEALTHY EATING", 
+    content: "Eating healthy means fueling your body with nutritious foods that give energy, support growth, and maintain overall well-being.<br> <b><h3>Focus on</h3></b><b> Fruits & Vegetables:</b> Rich in vitamins, minerals, and fiber.<br><b> Whole Grains:</b> Provide long-lasting energy and aid digestion.<br><b> Lean Proteins:</b> Help build and repair muscles—chicken, fish, beans, or tofu.<br><b> Healthy Fats:</b> Nuts, seeds, avocado, and olive oil support brain and heart health.<br><b> Hydration:</b> Drink plenty of water to stay energized and aid body functions.<br><b> Moderation:</b> Limit sugary, processed, and fried foods for better overall health.<br>Balanced meals and mindful eating help your body perform at its best." },
+
+    { title: "WHAT IS FITNESS?", 
+    content: "<b>Definition:</b> Fitness is the state of being healthy and strong, achieved through regular physical activity, good nutrition, and healthy habits.<br><b>Examples:</b> Running, swimming, cycling, yoga, and strength training all help improve fitness.<br><b>How It Works:</b> Fitness develops as your heart, lungs, and muscles work efficiently during activity, improving strength, endurance, and overall health over time.<br><b>Benefits:</b><br>• Increases energy<br>• Improves mood<br>• Supports a healthy weight<br>• Strengthens muscles and bones<br>• Enhances flexibility and movement<br><b>Purpose:</b> Fitness is not just about appearance. It helps you live healthier, move better, and feel confident in your daily life." }
+  ];
+
+  // Get the tip index safely from the URL
+  function getTipIndexFromUrl() {
+    const params = new URLSearchParams(window.location.search);
+    let raw = params.get('tip') || '0';
+    raw = raw.replace(/[^\d]/g, '');  // remove anything that is not a digit
+    let idx = parseInt(raw, 10);
+    if (isNaN(idx) || idx < 0 || idx >= tips.length) idx = 0;  // fallback to 0 if invalid
+    return idx;
+  }
+
+  let currentTip = getTipIndexFromUrl();
+
+  // Display the tip title and content
+  function displayTip() {
+    const tip = tips[currentTip];
+    document.getElementById('tipTitle').innerHTML = tip.title;
+    document.getElementById('tipContent').innerHTML = tip.content;
+
+    // Update the URL so refreshing keeps the same tip
+    history.replaceState(null, '', `?tip=${currentTip}`);
+  }
+
+  // Navigate to next/previous tip
+  function nextTip() {
+    currentTip = (currentTip + 1) % tips.length;
+    displayTip();
+  }
+
+  function prevTip() {
+    currentTip = (currentTip - 1 + tips.length) % tips.length;
+    displayTip();
+  }
+
+  // Attach buttons
+  document.getElementById('nextBtn').addEventListener('click', nextTip);
+  document.getElementById('prevBtn').addEventListener('click', prevTip);
+
+  // Initial display
+  displayTip();
+</script>
+
+</body>
+</html>
